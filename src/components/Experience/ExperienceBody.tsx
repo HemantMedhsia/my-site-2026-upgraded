@@ -6,7 +6,7 @@ import ExperienceList from "./ExperienceList";
 export const ExperienceBody: React.FC = () => {
     const [isReversed, setIsReversed] = useState<boolean>(false);
 
-    const timelineRef = useRef<HTMLDivElement>(null);
+    const timelineRef = useRef<HTMLUListElement>(null);
     const { scrollYProgress } = useScroll({
         target: timelineRef,
         offset: ["start 65%", "end 55%"],
